@@ -1,5 +1,5 @@
 {
-  "name": "Free VPS",
+  "name": "cloud pc ",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
   "features": {
     "ghcr.io/devcontainers/features/sshd:1": {}
